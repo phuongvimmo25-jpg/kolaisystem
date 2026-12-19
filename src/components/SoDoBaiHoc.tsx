@@ -53,6 +53,7 @@ const KIEU: Record<string, "truc" | "doc" | "luoi" | "hang"> = {
   "sa-ngay-2": "doc",
   "sa-ngay-3": "luoi",
   "sa-ngay-4": "hang",
+  "sa-ngay-5": "truc",
 };
 
 /** Cắt chuỗi thành nhiều dòng, mỗi dòng không quá `toiDa` ký tự. */

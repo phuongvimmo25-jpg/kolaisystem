@@ -358,10 +358,11 @@ export const ALL_LESSONS: Lesson[] = DAYS.flatMap((d) => d.lessons);
 // ─────────────────────────────────────────────────────────────
 
 /**
- * 8 video về Subagent trên kênh @Phongmenlyaigoglobalus, xếp từ cũ tới mới.
- * Khoá bài nộp "sa-ngay-1".."sa-ngay-4" — tách hẳn khỏi bài nộp khoá Skill
+ * 8 video về Subagent trên kênh @Phongmenlyaigoglobalus (ngày 1–4) + 6 video
+ * workshop "Trợ Lý Biết Tuốt" 5.1–5.6 (ngày 5, thêm 09/11/2026).
+ * Khoá bài nộp "sa-ngay-1".."sa-ngay-5" — tách hẳn khỏi bài nộp khoá Skill
  * ("ngay-1".."ngay-5") để mọi người bắt đầu lại từ 0 mà không xoá dữ liệu cũ.
- * Hàm recalc_points trong database chỉ đếm các mã này (supabase/KHOA_SUBAGENT_VE_0.sql).
+ * Hàm recalc_points trong database chỉ đếm các mã này (supabase/KHOA_SUBAGENT_NGAY_5.sql).
  */
 export const SUBAGENT_DAYS: Day[] = [
   {
@@ -532,9 +533,89 @@ export const SUBAGENT_DAYS: Day[] = [
       { icon: "trending-up", tieuDe: "Điều khiển từ xa", mota: "Ra lệnh bằng điện thoại" },
     ],
     loiChuc: [
-      "Bài cuối rồi. Bạn không còn dùng AI nữa — bạn đang điều hành nó.",
-      "Một công ty số chạy bằng Subagent. Giờ đem nó đi kiếm tiền thôi.",
-      "Cả chặng đường tới đây bạn đều tự đi. Đội Subagent sẽ đi cùng bạn phần còn lại.",
+      "Bạn không còn dùng AI nữa — bạn đang điều hành nó.",
+      "Một công ty số chạy bằng Subagent. Giờ dạy nó làm việc đúng DNA của bạn.",
+      "Đội Subagent đã sẵn. Ngày 5: dựng trợ lý biết tuốt làm việc thay bạn.",
+    ],
+  },
+  {
+    key: "sa-ngay-5",
+    day: 5,
+    title: "Ngày 5 — Trợ lý Biết Tuốt",
+    subtitle: "Nhân bản DNA của bạn thành một trợ lý AI làm việc thật: trực fanpage, chăm khách, dựng đội nhân sự AI và ra lệnh từ điện thoại.",
+    lessons: [
+      {
+        key: "sa5-b1",
+        code: "5.1",
+        title: "Giải Phóng Lãnh Đạo & Trợ Lý AI Biết Tuốt",
+        description:
+          "Mở đầu workshop giải phóng lãnh đạo: trợ lý ảo AI biết tuốt làm mọi việc từ nhắn tin, báo cáo, chốt đơn đến chạy quảng cáo, vì sao phải làm việc đúng DNA của mình, nỗi khó khi thuê người và vì sao khách thích nhắn với nhân viên hơn ông chủ.",
+        youtubeId: "C_uHueGSweI",
+        duration: "13 phút",
+      },
+      {
+        key: "sa5-b2",
+        code: "5.2",
+        title: "Nhân Bản DNA Thành Siêu Trợ Lý Làm Việc Thay Mình",
+        description:
+          "Thực hành trực tiếp: để agent tự edit video, ra lệnh trên điện thoại, dùng Claude Code, đặt tên cho trợ lý, tạo dự án và nhân bản DNA của chính mình thành một siêu trợ lý làm được việc, rồi kết nối với Chrome.",
+        youtubeId: "uNsTyo1g7ns",
+        duration: "13 phút",
+      },
+      {
+        key: "sa5-b3",
+        code: "5.3",
+        title: "Trợ Lý Trực Fanpage: Học Đúng DNA & Tự Trả Lời Khách",
+        description:
+          "Trợ lý học văn phong, kịch bản bán hàng và DNA của mình, tự bật trình duyệt vào fanpage, soạn phản hồi cho khách, tự khởi động đúng giờ; nguyên tắc bình luận là mình, nhắn tin là nhân viên, và vì sao chatbot cũ đã hết thời.",
+        youtubeId: "aZNKSu-WWDc",
+        duration: "20 phút",
+      },
+      {
+        key: "sa5-b4",
+        code: "5.4",
+        title: "Bản Đồ AI Cho Người Kinh Doanh & Đội Nhân Sự AI",
+        description:
+          "Build thành app chạy cả khi tắt máy, bản đồ ứng dụng AI cho người kinh doanh theo từng ngành, tự đăng lại TikTok sang Facebook, điều khiển từ điện thoại và Telegram, câu lệnh tạo đội nhân sự AI và để trợ lý trưởng duyệt quyền.",
+        youtubeId: "bK9NH8fo3HM",
+        duration: "23 phút",
+      },
+      {
+        key: "sa5-b5",
+        code: "5.5",
+        title: "Hỏi Đáp: Huấn Luyện Trợ Lý Riêng & Đội Agent Đa Kênh",
+        description:
+          "Hỏi đáp trực tiếp: trợ lý học thế nào khi mình chưa bán hàng, nhiều dự án có bị nhiễu, cắm kênh đối thủ, sai đầu vào đầu ra, so sánh chi phí với thuê nhân viên, đội agent làm Facebook, TikTok, YouTube và chọn Claude hay Gemini.",
+        youtubeId: "Zd5FscGnrXQ",
+        duration: "22 phút",
+      },
+      {
+        key: "sa5-b6",
+        code: "5.6",
+        title: "KOL AI Mastermind 60 Ngày: Hệ Thống Tự Động Cho Người Bán Hàng",
+        description:
+          "Phong chia sẻ hướng đi quốc tế và giới thiệu chương trình KOL AI Mastermind 60 ngày: chuyển kỹ năng thành sản phẩm, sàn skill, chiến lược 2 đô, tập trung bán hàng chứ không làm view, và mục tiêu có một hệ thống tự động sau 60 ngày.",
+        youtubeId: "kiLoN4uyc1M",
+        duration: "13 phút",
+      },
+    ],
+    assignment: "Nhân bản DNA của bạn thành một trợ lý biết tuốt và giao cho nó một việc thật đang làm hằng ngày.",
+    deliverables: [
+      "Đặt tên cho trợ lý, tạo dự án và gửi câu lệnh nhân bản DNA; chụp màn hình trợ lý tự xưng đúng tên",
+      "Liệt kê 5 việc bạn đang tự làm mà trước giờ \"không giao được cho ai\"",
+      "Cho trợ lý mở trình duyệt, học DNA của bạn trên một kênh (Facebook, TikTok hoặc YouTube) và soạn 3 câu trả lời khách đúng vai: bình luận là chủ, nhắn tin là nhân viên, khách muốn gặp chủ thì dẫn sang Zalo",
+      "Bật Remote Control, ra lệnh cho trợ lý từ điện thoại ít nhất một lần, chụp màn hình làm bằng chứng",
+    ],
+    soDo: [
+      { icon: "brain", tieuDe: "Nhân bản DNA", mota: "Đặt tên, giao vai trợ lý" },
+      { icon: "search", tieuDe: "Học việc thật", mota: "Kênh bạn đang bán hàng" },
+      { icon: "send", tieuDe: "Trực khách", mota: "Bình luận là chủ, nhắn tin là nhân viên" },
+      { icon: "trending-up", tieuDe: "Ra lệnh từ xa", mota: "Điều khiển bằng điện thoại" },
+    ],
+    loiChuc: [
+      "Bài cuối rồi. Bạn vừa có một trợ lý làm việc đúng DNA của chính bạn.",
+      "Khách tin nhân viên, bạn yên tâm giao việc. Giờ đi bán hàng thôi.",
+      "Cả chặng đường tới đây bạn đều tự đi. Trợ lý biết tuốt sẽ đi cùng bạn phần còn lại.",
     ],
   },
 ];
@@ -578,7 +659,7 @@ export const COURSES: Record<CourseId, Course> = {
       eyebrow: "Bắt đầu từ đây",
       title: "Subagent đã lớn thế nào trong 2 tháng",
       description:
-        "Dành 3 phút xem video này trước. Bạn sẽ thấy Subagent làm được gì, rồi đi lần lượt 4 ngày học từ hiểu khái niệm tới vận hành cả một công ty AI.",
+        "Dành 3 phút xem video này trước. Bạn sẽ thấy Subagent làm được gì, rồi đi lần lượt 5 ngày học từ hiểu khái niệm, vận hành cả một công ty AI tới dựng trợ lý biết tuốt làm việc thay bạn.",
     },
   },
 };
